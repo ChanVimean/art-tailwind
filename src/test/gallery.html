@@ -1,0 +1,525 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Adjust Path -->
+    <link href="../output.css" rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <title>Mini Art Gallery</title>
+  </head>
+
+  <body class="min-h-screen bg-gray-100 text-gray-900">
+    <!-- #region Navbar -->
+    <nav class="sticky top-0 w-full z-50 bg-white px-8 py-4 shadow">
+      <div class="flex items-center justify-between">
+        <h1 class="text-xl font-bold">
+          <i class="fa-solid fa-palette"></i>
+          ArtGallery
+        </h1>
+
+        <div class="flex gap-6">
+          <a href="#" class="text-gray-600 hover:text-gray-900">Home</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">Gallery</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">Artists</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <!-- #endregion -->
+
+    <!-- Main -->
+    <main class="px-8 py-10">
+      <!-- #region Section 1: Fixed height cards -->
+      <section class="mb-16">
+        <h2 class="mb-3 text-3xl font-bold">Featured Artworks</h2>
+
+        <p class="mb-8 text-gray-600">
+          Simple product cards with fixed image height, overlay favorite icons,
+          and a normal grid system.
+        </p>
+
+        <div class="grid grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=600"
+                alt="Abstract Painting"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Abstract Dreams</h3>
+              <p class="mb-3 text-sm text-gray-500">by Lena Hart</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$120</span>
+
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600"
+                alt="Colorful Art"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Color Flow</h3>
+              <p class="mb-3 text-sm text-gray-500">by Mina Cole</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$95</span>
+
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=600"
+                alt="Modern Gallery"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Silent Room</h3>
+              <p class="mb-3 text-sm text-gray-500">by Arin Vale</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$150</span>
+
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=600"
+                alt="Wall Art"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Golden Shape</h3>
+              <p class="mb-3 text-sm text-gray-500">by Kai Moon</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$180</span>
+
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Duplicate cards for testing -->
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=600"
+                alt="Abstract Painting"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Abstract Dreams Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Lena Hart</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$120</span>
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600"
+                alt="Colorful Art"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Color Flow Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Mina Cole</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$95</span>
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=600"
+                alt="Modern Gallery"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Silent Room Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Arin Vale</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$150</span>
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded bg-white shadow">
+            <div class="relative h-56 bg-gray-300">
+              <img
+                src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=600"
+                alt="Wall Art"
+                class="h-full w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Golden Shape Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Kai Moon</p>
+
+              <div class="flex items-center justify-between">
+                <span class="font-bold">$180</span>
+                <button
+                  class="rounded bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion -->
+
+      <!-- #region Section 2: Flexible height cards / Pinterest style -->
+      <section>
+        <h2 class="mb-3 text-3xl font-bold">Pinterest Style Gallery</h2>
+
+        <p class="mb-8 text-gray-600">
+          This section uses column classes. Cards can have different heights and
+          flow like a masonry layout.
+        </p>
+
+        <div class="columns-3 gap-6">
+          <!-- Masonry Card 1 -->
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600"
+                alt="Gallery Art"
+                class="h-80 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Soft Colors</h3>
+              <p class="mb-3 text-sm text-gray-500">by Nora Fine</p>
+              <p class="text-gray-600">
+                A calm artwork with soft tones and gentle texture.
+              </p>
+            </div>
+          </div>
+
+          <!-- Masonry Card 2 -->
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=600"
+                alt="Painting"
+                class="h-56 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Ocean Mood</h3>
+              <p class="mb-3 text-sm text-gray-500">by Juno Ray</p>
+              <p class="text-gray-600">Short card testing flexible height.</p>
+            </div>
+          </div>
+
+          <!-- Masonry Card 3 -->
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?w=600"
+                alt="Modern Painting"
+                class="h-96 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Large Moment</h3>
+              <p class="mb-3 text-sm text-gray-500">by Mira Stone</p>
+              <p class="text-gray-600">
+                This card is taller, so the column layout creates a Pinterest
+                style flow.
+              </p>
+            </div>
+          </div>
+
+          <!-- Masonry Card 4 -->
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600"
+                alt="Art Wall"
+                class="h-64 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Gallery Wall</h3>
+              <p class="mb-3 text-sm text-gray-500">by Rian Fox</p>
+              <p class="text-gray-600">Medium card with normal content.</p>
+            </div>
+          </div>
+
+          <!-- Duplicate testing cards -->
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600"
+                alt="Gallery Art"
+                class="h-72 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Soft Colors Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Nora Fine</p>
+              <p class="text-gray-600">Duplicate data for layout testing.</p>
+            </div>
+          </div>
+
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=600"
+                alt="Painting"
+                class="h-44 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Ocean Mood Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Juno Ray</p>
+              <p class="text-gray-600">Another short card.</p>
+            </div>
+          </div>
+
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?w=600"
+                alt="Modern Painting"
+                class="h-96 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Large Moment Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Mira Stone</p>
+              <p class="text-gray-600">
+                Tall duplicate card for testing how the layout stacks.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="mb-6 break-inside-avoid overflow-hidden rounded bg-white shadow"
+          >
+            <div class="relative">
+              <img
+                src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600"
+                alt="Art Wall"
+                class="h-60 w-full object-cover"
+              />
+
+              <button
+                class="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-700 shadow hover:text-red-500"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="p-5">
+              <h3 class="mb-1 text-lg font-bold">Gallery Wall Copy</h3>
+              <p class="mb-3 text-sm text-gray-500">by Rian Fox</p>
+              <p class="text-gray-600">Duplicate medium card.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 px-8 py-6 text-center text-white">
+      <p>© 2026 ArtGallery. Built with Tailwind CLI.</p>
+    </footer>
+  </body>
+</html>

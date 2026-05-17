@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!--
+      POSITION:
+
+      Relative
+      1. Absolute
+      2. Fixed
+      3. Sticky
+      4. Static - Default
+    -->
+
+    <!-- 3. Sticky -->
+    <nav class="flex sticky top-0 w-full z-50 justify-between bg-blue-100 shadow py-4 px-6">
+      <h2>Logo</h2>
+
+      <ul class="flex gap-4">
+        <li>Home</li>
+        <li>About</li>
+        <li>
+          <a href="/src/basic.html">Basic</a>
+        </li>
+        <li>Contact</li>
+      </ul>
+
+      <ul class="flex gap-4">
+        <li><i class="fa-solid fa-circle-user"></i></li>
+        <li><i class="fa-solid fa-bars"></i></li>
+      </ul>
+    </nav>
+
+    <!-- 1. Absolute -->
+    <div class="relative w-64 rounded-xl bg-white p-4 shadow">
+      <aside class="absolute right-4 top-4 text-2xl text-red-400 z-10">
+        <!-- <i class="fa-regular fa-heart"></i> -->
+        <i class="fa-solid fa-heart"></i>
+      </aside>
+
+      <div
+        class="mb-4 flex h-56 items-center justify-center rounded-lg bg-blue-100"
+      >
+        <img
+          src="https://png.pngtree.com/png-vector/20230902/ourmid/pngtree-black-t-shirt-mockup-hanging-realistic-t-shirt-png-image_9823288.png"
+          alt="Black T-shirt"
+          class="h-full object-contain"
+        />
+      </div>
+
+      <h3 class="mb-1 text-lg font-bold text-gray-900">Black T-Shirt</h3>
+
+      <p class="mb-4 text-xl font-bold text-blue-600">$99.90</p>
+
+      <button
+        class="w-full rounded-lg bg-gray-900 px-4 py-2 font-semibold text-white hover:bg-gray-700"
+      >
+        Buy
+      </button>
+    </div>
+
+    <!-- Temporary Content -->
+    <div class="bg-purple-300 h-125"></div>
+
+    <!-- 2. Fixed -->
+    <div class="fixed bottom-8 right-8">
+      <button
+        class="w-full rounded-lg bg-gray-900 px-4 py-2 font-semibold text-white hover:bg-gray-700"
+      >
+        Fixed
+      </button>
+    </div>
+  </body>
+</html>

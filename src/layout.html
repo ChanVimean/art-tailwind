@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layout</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav
+      class="flex sticky top-0 z-50 bg-white w-full justify-between px-6 py-4 shadow"
+    >
+      <!-- Website Logo -->
+      <div><i class="fa-solid fa-burger"></i></div>
+
+      <!-- Menu/Navigation -->
+      <ul class="flex gap-4">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Burger</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <!-- Other -->
+      <ul class="flex gap-4">
+        <li><i class="fa-solid fa-cart-arrow-down"></i></li>
+        <li><i class="fa-solid fa-circle-user"></i></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Content 1: Grid -->
+      <h1 class="text-center text-2xl my-6">Section 1</h1>
+      <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="bg-amber-200 rounded-xl grid place-content-center p-32">
+          Card 1
+        </div>
+        <div
+          class="bg-amber-400 rounded-xl grid justify-center items-center p-32"
+        >
+          Card 2
+        </div>
+        <div class="bg-amber-600 rounded-xl grid place-content-center p-32">
+          Card 3
+        </div>
+        <div
+          class="bg-amber-800 rounded-xl grid place-content-center p-32 text-white"
+        >
+          Card 4
+        </div>
+
+        <div
+          class="bg-red-400 rounded-xl flex justify-center items-center p-32"
+        >
+          Card 2
+        </div>
+        <div
+          class="bg-red-200 rounded-xl flex justify-center items-center p-32"
+        >
+          Card 2
+        </div>
+      </section>
+
+      <br />
+      <br />
+
+      <!-- Content 2: Column, flexible height -->
+      <h1 class="text-center text-2xl my-6">Section 2</h1>
+      <section class="columns-4 gap-6">
+        <img
+          src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=600"
+          alt="Gallery image"
+          class="mb-6 break-inside-avoid w-full rounded-xl object-cover"
+        />
+      </section>
+    </main>
+
+    <footer class="bg-gray-900 px-8 py-6 text-center text-white">
+      <p class="text-sm">© 2026 ArtGallery. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
